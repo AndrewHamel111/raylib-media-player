@@ -1,0 +1,120 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{E9C7FDCE-D52A-8D73-7EB0-C5296AF258F6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\debug">
+      <UniqueIdentifier>{3F6DA562-2B51-66B8-94B1-600B80B4503A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\external">
+      <UniqueIdentifier>{5B6C24A4-C7D8-DF9E-90CC-77FCFCF70107}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{21EB8090-0D4E-1035-B6D3-48EBA215DCB7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\debug">
+      <UniqueIdentifier>{771A7407-63FE-345D-CC5E-2FB0B8611FDF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\external">
+      <UniqueIdentifier>{93AE2E1D-FF1A-EA17-C80E-8275343A0C80}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game Resource Files">
+      <UniqueIdentifier>{BAF00917-2652-E724-AFBF-2DD71B201EE4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game Resource Files\icons">
+      <UniqueIdentifier>{05C7D475-7189-0800-BA39-978C263BE1DD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game Resource Files\videos">
+      <UniqueIdentifier>{531C274F-3F2C-D31F-A8E5-373E9414C2B8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Windows Resource Files">
+      <UniqueIdentifier>{6B659E97-575F-C7E9-40CC-5DFA2C652D56}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\debug\debug.h">
+      <Filter>Header Files\debug</Filter>
+    </ClInclude>
+    <ClInclude Include="src\debug\debug_menu.h">
+      <Filter>Header Files\debug</Filter>
+    </ClInclude>
+    <ClInclude Include="src\external\raygui.h">
+      <Filter>Header Files\external</Filter>
+    </ClInclude>
+    <ClInclude Include="src\external\raymedia.h">
+      <Filter>Header Files\external</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\debug\debug_menu.c">
+      <Filter>Source Files\debug</Filter>
+    </ClCompile>
+    <ClCompile Include="src\external\rmedia.c">
+      <Filter>Source Files\external</Filter>
+    </ClCompile>
+    <ClCompile Include="src\main.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="resources\broadway.ttf">
+      <Filter>Game Resource Files</Filter>
+    </None>
+    <None Include="resources\icons\LICENSE">
+      <Filter>Game Resource Files\icons</Filter>
+    </None>
+    <None Include="resources\videos\trailer.mp4">
+      <Filter>Game Resource Files\videos</Filter>
+    </None>
+    <None Include="src\icon.ico">
+      <Filter>Windows Resource Files</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="src\application.rc">
+      <Filter>Windows Resource Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="resources\icons\icon_blur.png">
+      <Filter>Game Resource Files\icons</Filter>
+    </Image>
+    <Image Include="resources\icons\icon_brightness.png">
+      <Filter>Game Resource Files\icons</Filter>
+    </Image>
+    <Image Include="resources\icons\icon_contrast.png">
+      <Filter>Game Resource Files\icons</Filter>
+    </Image>
+    <Image Include="resources\icons\icon_fast_forward.png">
+      <Filter>Game Resource Files\icons</Filter>
+    </Image>
+    <Image Include="resources\icons\icon_fast_rewind.png">
+      <Filter>Game Resource Files\icons</Filter>
+    </Image>
+    <Image Include="resources\icons\icon_loop.png">
+      <Filter>Game Resource Files\icons</Filter>
+    </Image>
+    <Image Include="resources\icons\icon_no_sound.png">
+      <Filter>Game Resource Files\icons</Filter>
+    </Image>
+    <Image Include="resources\icons\icon_pause.png">
+      <Filter>Game Resource Files\icons</Filter>
+    </Image>
+    <Image Include="resources\icons\icon_play.png">
+      <Filter>Game Resource Files\icons</Filter>
+    </Image>
+    <Image Include="resources\icons\icon_restart.png">
+      <Filter>Game Resource Files\icons</Filter>
+    </Image>
+    <Image Include="resources\icons\icon_saturation.png">
+      <Filter>Game Resource Files\icons</Filter>
+    </Image>
+    <Image Include="resources\icons\icon_speed.png">
+      <Filter>Game Resource Files\icons</Filter>
+    </Image>
+    <Image Include="resources\icons\icon_volume.png">
+      <Filter>Game Resource Files\icons</Filter>
+    </Image>
+  </ItemGroup>
+</Project>
